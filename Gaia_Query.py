@@ -29,7 +29,7 @@ print(f"Querying Gaia DR4 for all stars with parallaxes between {pmin} and {pmax
 #will need to update to gaia data release 5 when it comes out (NET 2030)
 
 query = f"""
-SELECT designation, l, b, parallax, phot_g, bp, rp, teff, mh, logg
+SELECT designation, l, b, parallax, phot_g_mean_flux, bp_rp, teff, mh, logg
 FROM gaiadr4.gaia_source
 WHERE parallax > {pmax} AND parallax < {pmin}
 """
