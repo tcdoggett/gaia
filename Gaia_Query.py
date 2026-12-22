@@ -1,16 +1,8 @@
-#this script pulls Gaia data based on distance from the solar system
+#this script pulls Gaia data based on distance from Sol
 
 print("Initializing...")
-import os
 import random
-import numpy as np
 from astroquery.gaia import Gaia
-from astroquery.simbad import Simbad
-from astropy.table import Table
-import pandas as pd
-import re
-import math
-import sys
 
 def get_random_quote():
 
@@ -37,13 +29,14 @@ print(f"Querying Gaia DR4 for all stars with parallaxes between {pmin} and {pmax
 #will need to update to gaia data release 5 when it comes out (NET 2030)
 
 query = f"""
-SELECT designation, l, b, parallax, phot_g_mean_mag, bp_rp, bp_g, g_rp, teff_gspphot, mh_gspphot, logg_gspphot
+SELECT designation, l, b, parallax, phot_g, bp, rp, teff, mh, logg
 FROM gaiadr4.gaia_source
 WHERE parallax > {pmax} AND parallax < {pmin}
 """
 job = Gaia.launch_job_async(query)
 table = job.get_results()
-print("GAIA done")
+print("Query of GAIA DR4 completed")
 
 #%%
 gaia_DR4_df = table.to_pandas()
+gaia_DR4_df.to_csv("gaia_DR4_results.csv", index=False)
