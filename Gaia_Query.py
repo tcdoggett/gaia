@@ -1,5 +1,6 @@
 #this script pulls Gaia data based on distance from Sol
 
+
 print("Initializing...")
 import random
 from astroquery.gaia import Gaia
@@ -16,6 +17,10 @@ def get_random_quote():
 
 if __name__ == "__main__":
     print(get_random_quote())
+
+# n.b. get following message:
+# The archive web interface is performing poorly and recovery investigations are ongoing. Please consider using programmatic access: https://www.cosmos.esa.int/web/gaia-users/archive/programmatic-access
+# need to revise code to use programmatic access instead of the web interface
 
 # %%
 
