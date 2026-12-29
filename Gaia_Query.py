@@ -1,4 +1,7 @@
-#this script pulls Gaia data based on user-defined distance from the solar system and saves to a csv file
+# this script pulls Gaia data based on user-defined distance from the solar system and saves to a csv file
+
+# current issue: get message from server when attempt to run recommending switch to programmatic access
+# current issue: does not return any results when run
 
 print("Initializing...")
 import random

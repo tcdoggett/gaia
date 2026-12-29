@@ -1,3 +1,7 @@
+# RETIRED SCRIPT - 
+# OBE #1: as of 12/31/2026 - SIMBAD has been down for 30+ days due to cybersecurity incident
+# OBE #2: as of 12/31/2026 - Gaia DR4 has supplanted DR3
+
 #this script pulls Gaia data based on distance from the solar system and converts to sol-centric (x,y,z) coordinates
 
 print("Initializing...")
