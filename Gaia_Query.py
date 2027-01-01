@@ -24,6 +24,12 @@ if __name__ == "__main__":
 
 # %%
 
+print ("Logging into Gaia Archive")
+username = input("Enter your Gaia username: ")
+password = input("Enter your Gaia password: ")
+
+Gaia.login(user=username, password=password)
+
 pmin = input("Enter inner parallax in milliarcseconds - e.g. set to 770 or higher to include Proxima Centauri: ") 
 pmax = input("Enter outer parallax in milliarcseconds - e.g. set to 40 to reach out to 25 parsecs from Sol: ")
 
