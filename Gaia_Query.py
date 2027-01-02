@@ -33,7 +33,7 @@ Gaia.login(user=username, password=password)
 pmin = input("Enter inner parallax in milliarcseconds - e.g. set to 770 or higher to include Proxima Centauri: ") 
 pmax = input("Enter outer parallax in milliarcseconds - e.g. set to 40 to reach out to 25 parsecs from Sol: ")
 
-print(f"Querying Gaia DR4 for all stars with parallaxes between {pmin} and {pmax} milliarcseconds")
+print(f"Querying Gaia Data Release 4 for all stars with parallaxes between {pmin} and {pmax} milliarcseconds")
 #query Gaia dataset for galactic longitude, latitude and parallax of stars within user-defined parallaxes
 #will need to update to gaia data release 5 (gaiadr5) (eta 2030)
 
